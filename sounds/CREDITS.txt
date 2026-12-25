@@ -1,0 +1,179 @@
+SOUND CREDITS
+
+The recordings in this folder come from Wikimedia Commons. Each was trimmed, cleaned up, levelled and converted to AAC for the
+game (some were made into loops), so every file here is an adapted version of the original. Clips made from a CC BY-SA recording
+are shared under that same licence.
+
+Carl Frei kermisorgel - SoundCloud - Thijs Haenen
+  By: Thijs Haenen
+  Licence: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/)
+  From: https://commons.wikimedia.org/wiki/File:Carl_Frei_kermisorgel_-_SoundCloud_-_Thijs_Haenen.ogg
+  Used in: organ.aac
+
+Draaimolen Kermis Santpoort 120803 01.wav - SoundCloud - the riel thing
+  By: the_riel_thing
+  Licence: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/)
+  From: https://commons.wikimedia.org/wiki/File:Draaimolen_Kermis_Santpoort_120803_01.wav_-_SoundCloud_-_the_riel_thing.ogg
+  Used in: merry.aac
+
+Laughter(s)
+  By: sagetyrtle
+  Licence: CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+  From: https://commons.wikimedia.org/wiki/File:Laughter(s).ogg
+  Used in: laugh1.aac, laugh2.aac, laugh3.aac, laugh4.aac, laugh5.aac, laugh6.aac
+
+Clapping hurray
+  By: starlite
+  Licence: Public domain
+  From: https://commons.wikimedia.org/wiki/File:Clapping_hurray.ogg
+  Used in: cheer.aac, clap.aac
+
+Ohhh ahhh
+  By: starlite
+  Licence: Public domain
+  From: https://commons.wikimedia.org/wiki/File:Ohhh_ahhh.ogg
+  Used in: ooh.aac, aah.aac
+
+Wurstelprater Wien 2024 Luftgewehr Pressluft schießt zweimal
+  By: DrTrumpet
+  Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+  From: https://commons.wikimedia.org/wiki/File:Wurstelprater_Wien_2024_Luftgewehr_Pressluft_schie%C3%9Ft_zweimal.ogg
+  Used in: pop1.aac, pop2.aac
+
+WWS Telephone8211ringing
+  By: Work With Sounds / Technical Museum of Slovenia
+  Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+  From: https://commons.wikimedia.org/wiki/File:WWS_Telephone8211ringing.ogg
+  Used in: ring1.aac
+
+WWS AutomatictelephoneSiemensampHalske8211ringing
+  By: Work With Sounds / Technical Museum of Slovenia
+  Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+  From: https://commons.wikimedia.org/wiki/File:WWS_AutomatictelephoneSiemensampHalske8211ringing.ogg
+  Used in: ring2.aac
+
+FunTime Chaos Pendel Black Mamba Wurstelprater Wien 2024 Prater
+  By: DrTrumpet
+  Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+  From: https://commons.wikimedia.org/wiki/File:FunTime_Chaos_Pendel_Black_Mamba_Wurstelprater_Wien_2024_Prater.ogg
+  Used in: scream1.aac, scream2.aac, scream3.aac
+
+Wurstelprater Wien 2024 Sombrero Karusell
+  By: DrTrumpet
+  Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+  From: https://commons.wikimedia.org/wiki/File:Wurstelprater_Wien_2024_Sombrero_Karusell.ogg
+  Used in: scream4.aac, scream5.aac, scream6.aac
+
+Gull 1
+  By: avphillips
+  Licence: Public domain
+  From: https://commons.wikimedia.org/wiki/File:Gull_1.ogg
+  Used in: gull1.aac, gull2.aac, gull3.aac
+
+Computer keyboard
+  By: russiandoll
+  Licence: Public domain
+  From: https://commons.wikimedia.org/wiki/File:Computer_keyboard.ogg
+  Used in: keysA.aac, keysB.aac, keysC.aac
+
+360703 eguobyte large-crowd-medium-distance-stereo
+  By: eguobyte
+  Licence: CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+  From: https://commons.wikimedia.org/wiki/File:360703_eguobyte_large-crowd-medium-distance-stereo.wav
+  Used in: crowd.aac
+
+La fete foraine
+  By: aldor
+  Licence: Public domain
+  From: https://commons.wikimedia.org/wiki/File:La_fete_foraine.ogg
+  Used in: fair.aac
+
+Autodrom im Prater 25s
+  By: Isiwal
+  Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+  From: https://commons.wikimedia.org/wiki/File:Autodrom_im_Prater_25s.ogg
+  Used in: bumper.aac
+
+Margie on JBS steam calliope
+  By: Calliopeman316 (talk)
+  Licence: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/)
+  From: https://commons.wikimedia.org/wiki/File:Margie_on_JBS_steam_calliope.ogg
+  Used in: calliope.aac
+
+Orgue de barbarie
+  By: aldor
+  Licence: Public domain
+  From: https://commons.wikimedia.org/wiki/File:Orgue_de_barbarie.ogg
+  Used in: barbarie.aac
+
+Part of fireworks
+  By: stephan
+  Licence: Public domain
+  From: https://commons.wikimedia.org/wiki/File:Part_of_fireworks.ogg
+  Used in: boom1.aac, boom2.aac, boom3.aac
+
+Alcatraz San Francisco's Prison The Sound of the Cell Doors
+  By: Michele Pierangeli
+  Licence: CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/)
+  From: https://commons.wikimedia.org/wiki/File:Alcatraz_San_Francisco%27s_Prison_The_Sound_of_the_Cell_Doors.webm
+  Used in: celldoor1.aac, celldoor2.aac, celldoor3.aac, celllatch.aac
+
+Open-space office ambiance
+  By: Mooeypoo
+  Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+  From: https://commons.wikimedia.org/wiki/File:Open-space_office_ambiance.ogg
+  Used in: office.aac
+
+Oceanwavescrushing
+  By: Luftrum
+  Licence: CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/)
+  From: https://commons.wikimedia.org/wiki/File:Oceanwavescrushing.ogg
+  Used in: waves.aac
+
+WWS Typewriter
+  By: Work With Sounds / Konrad Gutkowski
+  Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+  From: https://commons.wikimedia.org/wiki/File:WWS_Typewriter.ogg
+  Used in: typew1.aac, typew2.aac, typew3.aac
+
+Street organ playing a waltz
+  By: Live recorded.
+  Licence: Public domain
+  From: https://commons.wikimedia.org/wiki/File:Street_organ_playing_a_waltz.ogg
+  Used in: waltz.aac
+
+Phoenix Knoebels PTC Wooden Roller Coaster POVs
+  By: Canobie Coaster
+  Licence: CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/)
+  From: https://commons.wikimedia.org/wiki/File:Phoenix_Knoebels_PTC_Wooden_Roller_Coaster_POVs.webm
+  Used in: coaster.aac, chain.aac, scream7.aac, scream8.aac
+
+Canon T50 shutter noise
+  By: Francois C
+  Licence: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/)
+  From: https://commons.wikimedia.org/wiki/File:Canon_T50_shutter_noise.ogg
+  Used in: shutter.aac
+
+WWS Laserfax
+  By: Work With Sounds / Werstas
+  Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+  From: https://commons.wikimedia.org/wiki/File:WWS_Laserfax.ogg
+  Used in: fax.aac, fax2.aac
+
+Group discussion 1
+  By: ezwa
+  Licence: Public domain
+  From: https://commons.wikimedia.org/wiki/File:Group_discussion_1.ogg
+  Used in: talk.aac
+
+Rusty metal door clasp
+  By: stephan
+  Licence: Public domain
+  From: https://commons.wikimedia.org/wiki/File:Rusty_metal_door_clasp.ogg
+  Used in: clasp.aac
+
+Metal cabinet door jarring
+  By: stephan
+  Licence: Public domain
+  From: https://commons.wikimedia.org/wiki/File:Metal_cabinet_door_jarring.ogg
+  Used in: cabinet.aac, cabinet2.aac
